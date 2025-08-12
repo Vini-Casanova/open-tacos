@@ -299,6 +299,20 @@
           35.64253221862212, 139.77620050196577
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "firstName": "Vinícius",
+        "githubId": "Vini-Casanova",
+        "favoriteCrag": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4637428040095664, -48.50484584193794
+        ]
+      }
     }
   ]
 }
